@@ -26,4 +26,5 @@ Then in order to install, run:
     $ sudo make install
 
 Installation location is determined by the `PREFIX` variable
-(`/usr/local` by default).
+(`/usr` by default). To stage the files for a package, also set
+`DESTDIR`, for example `make PREFIX=/usr DESTDIR=/tmp/pkg install`.
